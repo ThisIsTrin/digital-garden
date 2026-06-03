@@ -1,3 +1,0 @@
-#computer 
-
-[[Rectified Linear Unit]]

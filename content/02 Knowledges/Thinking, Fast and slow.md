@@ -1,3 +1,0 @@
-#psycology
-
-[[Two Systems]]
